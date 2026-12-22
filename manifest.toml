@@ -59,7 +59,7 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
     url = "https://github.com/roundcube/roundcubemail/archive/9ed51c70e97b7c11a0872c96fe3ce3e3993833ff.zip"
-    sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    sha256 = "c95ffb7996f42606e862605eae3c7db5618fe6632bc3d193451ab59488f2ad77"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "roundcubemail-\\d+\\.\\d+\\.\\d+\\.tar\\.gz$"
 
